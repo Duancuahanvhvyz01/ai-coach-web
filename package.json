@@ -1,0 +1,1 @@
+{"type":"module","private":true,"name":"ai-coach-web","scripts":{"test":"node tests/kiem_thu_danh_gia.mjs"}}
