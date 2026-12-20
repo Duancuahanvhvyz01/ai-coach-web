@@ -1,0 +1,68 @@
+{
+  "ghi_chu": "Tham số vận hành của bộ phân tích (phiên bản đánh giá 3 – tự động hoàn toàn). Không phải tiêu chí của tài liệu. Mọi giá trị có thể chỉnh trong trang Cấu hình đánh giá → Tham số phân tích.",
+  "phien_ban": 3,
+  "do_tin_cay_toi_thieu_diem_khop": 0.5,
+  "do_tin_cay_toi_thieu_phep_do": 0.5,
+  "do_tin_cay_toi_thieu_ket_luan_chua_dat": 0.6,
+  "do_tin_cay_ket_luan_tu_mot_lan": 0.75,
+  "he_so_dung_sai": 1.0,
+  "he_so_dung_sai_mo_ta": "Nhân với dung sai đo của từng phép đo (ghi trong config/tieu_chi.json). 1 = mặc định; 0 = so khớp tuyệt đối với khoảng của tài liệu (không khuyến nghị vì sai số camera/AI); 1,5 = nới thêm 50%.",
+  "he_so_dung_sai_theo_tin_cay": {
+    "cao": 1.0,
+    "trung_binh": 1.1,
+    "thap": 1.2
+  },
+  "dung_sai_mac_dinh": {
+    "°": 5,
+    "cm": 5,
+    "*": 0
+  },
+  "vung_can_nguong_mac_dinh": {
+    "°": 6,
+    "cm": 5,
+    "*": 0
+  },
+  "ty_le_lan_chuyen_dat_toi_thieu": 0.6,
+  "ty_le_lan_sai_de_ket_luan_chua_dat": 0.5,
+  "so_lan_sai_toi_thieu_ket_luan_chua_dat": 2,
+  "ty_le_phep_do_toi_thieu_moi_lan": 0.4,
+  "tu_dong_loai_lan_khong_hop_le": true,
+  "nguong_diem_dat_yeu_cau": 0.75,
+  "nguong_diem_chua_dat_yeu_cau": 0.3,
+  "nguong_diem_dat_tieu_chi": 0.7,
+  "nguong_diem_chua_dat_tieu_chi": 0.4,
+  "nguong_diem_dat_lan_chuyen": 0.75,
+  "nguong_diem_chua_dat_lan_chuyen": 0.55,
+  "ty_le_yeu_cau_do_duoc_toi_thieu": 0.6,
+  "lech_thoi_gian_phoi_hop_toi_da_s": 0.3,
+  "lech_thoi_gian_khuyu_goi_toi_da_s": 0.4,
+  "duong_kinh_bong_cm": 21.0,
+  "he_so_tin_cay_uoc_luong_3d": 0.6,
+  "quy_tac_gop_tieu_chi": "theo_ty_le",
+  "quy_tac_gop_tieu_chi_mo_ta": {
+    "theo_ty_le": "Khuyến nghị. Mỗi yêu cầu/tiêu chí tính điểm từ các phần ĐÃ có kết luận (Đạt = 1, Cần cải thiện = 0,5, Chưa đạt = 0). Tiêu chí Đạt khi điểm ≥ 0,7; Chưa đạt khi điểm < 0,4 và có yêu cầu chưa đạt rõ ràng; còn lại Cần cải thiện. Phần chưa đủ dữ liệu quan sát không bị tính là sai. Tiêu chí cần ≥ 60% số yêu cầu có kết luận (ví dụ 3/4 hoặc 2/3); ít hơn thì tiêu chí ghi 'Chưa đủ dữ liệu quan sát' nhưng vẫn hiện kết quả sơ bộ của phần đo được.",
+    "nghiem_ngat": "Không khuyến nghị (cách chấm cũ). Tiêu chí Đạt khi TẤT CẢ yêu cầu thành phần Đạt. Có một yêu cầu Chưa đạt → cả tiêu chí Chưa đạt. Còn yêu cầu chưa đo được → Chưa đủ dữ liệu quan sát."
+  },
+  "toc_do_xu_ly": {
+    "Nhanh": {
+      "fps_phan_tich": 10,
+      "mo_hinh": "lite",
+      "chieu_rong_xu_ly": 640
+    },
+    "Cân bằng": {
+      "fps_phan_tich": 15,
+      "mo_hinh": "full",
+      "chieu_rong_xu_ly": 960
+    },
+    "Chính xác": {
+      "fps_phan_tich": 30,
+      "mo_hinh": "heavy",
+      "chieu_rong_xu_ly": 1280
+    }
+  },
+  "thoi_luong_toi_da_giay": 180,
+  "nhan_dien_ban_tay": true,
+  "chieu_cao_luoi_m": 2.24,
+  "chieu_cao_luoi_m_mo_ta": "Chiều cao mép trên lưới dùng cho yêu cầu 5.2 thấp tay. Mặc định 2,24 m (lưới nữ); lưới nam 2,43 m; lớp học có thể dùng lưới thấp hơn – giáo viên chỉnh theo thực tế.",
+  "lech_huong_toi_da_deg": 15
+}

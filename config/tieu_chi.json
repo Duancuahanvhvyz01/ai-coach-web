@@ -1,0 +1,1255 @@
+{
+ "nguon": "Tiêu chí đánh giá.docx – TIÊU CHÍ ĐÁNH GIÁ KĨ THUẬT CHUYỀN BÓNG CHO HỌC SINH LỚP 10",
+ "ghi_chu": "Trường 'noi_dung' của mỗi tiêu chí và mỗi yêu cầu được chép nguyên văn từ tài liệu; khoảng 'khoang' có nguon_nguong = 'tai_lieu' lấy đúng số của tài liệu. Trường 'thanh_phan' là cách hệ thống tách một yêu cầu thành các phép đo tự động. 'nguon_nguong' = 'he_thong' nghĩa là ngưỡng vận hành do hệ thống đề xuất vì tài liệu không ghi số – giáo viên chỉnh được. 'dung_sai' là sai số đo cho phép (không phải nới tiêu chuẩn), 'vung_can_nguong' là vùng sau dung sai được xếp Cần cải thiện. PHIÊN BẢN 3: mọi nội dung trước đây do giáo viên quan sát nay được AI đo tự động; phép đo có 'gian_tiep' = true là chỉ số thay thế (ước lượng gián tiếp) – luôn kèm 'han_che' và bị giảm độ tin cậy. Khi không đo được, phép đo ghi 'Chưa đủ dữ liệu quan sát' (không tính là Chưa đạt, không làm khóa kết quả).",
+ "ky_thuat": {
+  "thap_tay": {
+   "ten": "Chuyền bóng thấp tay",
+   "tieu_de_tai_lieu": "1. Kĩ thuật chuyền bóng thấp tay",
+   "tieu_chi": [
+    {
+     "stt": 1,
+     "ten": "Tư thế chuẩn bị và di chuyển đón bóng",
+     "ten_ngan": "Tư thế chuẩn bị",
+     "yeu_cau": [
+      {
+       "ma": "1.1",
+       "noi_dung": "Hai chân rộng bằng hoặc hơn vai, khoảng cách hai bàn chân bằng 1,0–1,3 lần chiều rộng vai",
+       "thanh_phan": [
+        {
+         "ma": "stance",
+         "loai": "tu_dong",
+         "phep_do": "stance_ratio",
+         "giai_doan": "chuan_bi",
+         "khoang": [
+          1.0,
+          1.3
+         ],
+         "don_vi": "lần",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Tỉ lệ khoảng cách hai cổ chân / chiều rộng hai vai",
+         "dung_sai": 0.1,
+         "vung_can_nguong": 0.15,
+         "ly_do_dung_sai": "Điểm cổ chân dao động và phối cảnh camera làm tỉ lệ chân/vai lệch khoảng ±0,1–0,15",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "1.2",
+       "noi_dung": "Góc gối duy trì khoảng 120°–150°",
+       "thanh_phan": [
+        {
+         "ma": "knee_ready",
+         "loai": "tu_dong",
+         "phep_do": "knee_angle",
+         "giai_doan": "chuan_bi",
+         "khoang": [
+          120,
+          150
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Góc khớp gối (hông–gối–cổ chân), trung vị trong giai đoạn chuẩn bị",
+         "dung_sai": 6,
+         "vung_can_nguong": 8,
+         "ly_do_dung_sai": "Sai số góc khớp của mô hình khung xương MediaPipe từ video một camera thường khoảng 5–10° (hình chiếu, che khuất, rung điểm khớp)",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "1.3",
+       "noi_dung": "Thân người ngả trước khoảng 15°–30° so với phương thẳng đứng",
+       "thanh_phan": [
+        {
+         "ma": "lean_ready",
+         "loai": "tu_dong",
+         "phep_do": "torso_lean",
+         "giai_doan": "chuan_bi",
+         "khoang": [
+          15,
+          30
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Góc giữa đoạn hông–vai và phương thẳng đứng, dương = ngả về trước",
+         "dung_sai": 5,
+         "vung_can_nguong": 6,
+         "ly_do_dung_sai": "Sai số góc khớp của mô hình khung xương MediaPipe từ video một camera thường khoảng 5–10° (hình chiếu, che khuất, rung điểm khớp); góc ngả thân phụ thuộc vị trí điểm hông vốn kém ổn định",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "1.4",
+       "noi_dung": "Trọng tâm hạ thấp, mắt hướng về bóng, chủ động di chuyển đến điểm rơi của bóng",
+       "thanh_phan": [
+        {
+         "ma": "com_low",
+         "loai": "tu_dong",
+         "phep_do": "hip_drop",
+         "giai_doan": "chuan_bi",
+         "khoang": [
+          0.05,
+          null
+         ],
+         "don_vi": "× chiều dài chân",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Trọng tâm hạ thấp: hông ở giai đoạn chuẩn bị thấp hơn vị trí cao nhất của hông trong lần chuyền ít nhất 5% chiều dài chân",
+         "dung_sai": 0.02,
+         "vung_can_nguong": 0.03,
+         "ly_do_dung_sai": "Độ cao hông chuẩn hóa theo chiều dài chân có nhiễu khoảng ±0,02",
+         "nguon_dung_sai": "he_thong"
+        },
+        {
+         "ma": "eyes_ball",
+         "loai": "tu_dong",
+         "phep_do": "head_ball_angle_deg",
+         "giai_doan": "chuan_bi",
+         "khoang": [
+          null,
+          45
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Mắt hướng về bóng – ước lượng gián tiếp: góc giữa hướng mặt (tai → mũi) và hướng tới bóng trong 0,6 s trước khi chạm bóng",
+         "dung_sai": 8,
+         "vung_can_nguong": 12,
+         "ly_do_dung_sai": "Hướng mặt ước lượng từ điểm tai – mũi, sai số khoảng 5–10°",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "AI không nhìn thấy con ngươi; chỉ đo được hướng đầu. Không đo được khi người tập quay thẳng mặt vào camera."
+        },
+        {
+         "ma": "move_to_ball",
+         "loai": "tu_dong",
+         "phep_do": "ball_lateral_body",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          null,
+          0.5
+         ],
+         "don_vi": "× chiều rộng vai",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Chủ động di chuyển đến điểm rơi – bóng được đón ở trước giữa thân (độ lệch ngang của bóng so với giữa hông lúc chạm bóng; cần góc chính diện/sau lưng)",
+         "dung_sai": 0.1,
+         "vung_can_nguong": 0.15,
+         "ly_do_dung_sai": "Sai số ước lượng từ video một camera",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "Đo kết quả của việc di chuyển (vị trí đón bóng), không đo bước chân."
+        },
+        {
+         "ma": "move_to_ball_fwd",
+         "loai": "tu_dong",
+         "phep_do": "ball_forward_body",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          0.4,
+          1.6
+         ],
+         "don_vi": "× chiều dài thân",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Chủ động di chuyển đến điểm rơi – bóng được đón ở phía trước thân trong tầm với (khoảng bóng trước hông lúc chạm bóng; cần góc nghiêng/chéo)",
+         "dung_sai": 0.1,
+         "vung_can_nguong": 0.2,
+         "ly_do_dung_sai": "Sai số ước lượng từ video một camera",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "Đo kết quả của việc di chuyển (vị trí đón bóng), không đo bước chân."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "stt": 2,
+     "ten": "Cách tạo hình tay",
+     "ten_ngan": "Hình tay",
+     "yeu_cau": [
+      {
+       "ma": "2.1",
+       "noi_dung": "Hai bàn tay đặt chồng lên nhau, hai ngón cái song song",
+       "thanh_phan": [
+        {
+         "ma": "hands_stacked",
+         "loai": "tu_dong",
+         "phep_do": "hands_join_gap",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          null,
+          1.0
+         ],
+         "don_vi": "× cỡ bàn tay",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Hai bàn tay đặt chồng lên nhau: khoảng cách hai lòng bàn tay quanh lúc chạm bóng (MediaPipe Hands)",
+         "dung_sai": 0.15,
+         "vung_can_nguong": 0.25,
+         "ly_do_dung_sai": "Điểm bàn tay nhỏ trên hình, sai số khoảng 10–15% cỡ bàn tay",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "Bàn tay nhỏ trên hình nên độ tin cậy phụ thuộc độ phân giải video; khi không nhận diện được bàn tay, hệ thống dùng điểm ngón của khung xương (tin cậy thấp, không dùng để kết luận Chưa đạt)."
+        },
+        {
+         "ma": "thumbs_parallel",
+         "loai": "tu_dong",
+         "phep_do": "thumbs_parallel_deg",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          null,
+          20
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Hai ngón cái song song: góc giữa hướng hai ngón cái (MediaPipe Hands)",
+         "dung_sai": 8,
+         "vung_can_nguong": 10,
+         "ly_do_dung_sai": "Hướng ngón cái trên hình chiếu 2D, sai số khoảng 8°",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "Hình chiếu 2D; ngón cái bị che khi quay nghiêng."
+        }
+       ]
+      },
+      {
+       "ma": "2.2",
+       "noi_dung": "Hai khuỷu tay duỗi gần thẳng, góc khuỷu tay 165°–180°",
+       "thanh_phan": [
+        {
+         "ma": "elbow_platform",
+         "loai": "tu_dong",
+         "phep_do": "elbow_angle_both",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          165,
+          180
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Góc khuỷu tay (vai–khuỷu–cổ tay) của cả hai tay quanh thời điểm tiếp xúc bóng",
+         "dung_sai": 8,
+         "vung_can_nguong": 8,
+         "ly_do_dung_sai": "Sai số góc khớp của mô hình khung xương MediaPipe từ video một camera thường khoảng 5–10° (hình chiếu, che khuất, rung điểm khớp); khi tay duỗi hướng về camera, góc gần thẳng bị hình chiếu thu nhỏ",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "2.3",
+       "noi_dung": "Hai cẳng tay khép sát, tạo thành mặt phẳng tiếp xúc bóng",
+       "thanh_phan": [
+        {
+         "ma": "forearms_close",
+         "loai": "tu_dong",
+         "phep_do": "wrist_gap",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          null,
+          0.35
+         ],
+         "don_vi": "× chiều rộng vai",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Khoảng cách hai cổ tay / chiều rộng vai quanh thời điểm tiếp xúc",
+         "dung_sai": 0.08,
+         "vung_can_nguong": 0.12,
+         "ly_do_dung_sai": "Điểm cổ tay của hai tay đặt sát nhau thường bị nhận lệch vài cm",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "2.4",
+       "noi_dung": "Hai vai cân đối, cánh tay giữ ổn định trước thân người",
+       "thanh_phan": [
+        {
+         "ma": "shoulder_level",
+         "loai": "tu_dong",
+         "phep_do": "shoulder_tilt",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          null,
+          10
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Độ nghiêng đường nối hai vai so với phương ngang (giá trị tuyệt đối)",
+         "dung_sai": 4,
+         "vung_can_nguong": 6,
+         "ly_do_dung_sai": "Điểm vai dao động ±2–4° khi người xoay thân",
+         "nguon_dung_sai": "he_thong"
+        },
+        {
+         "ma": "arms_front",
+         "loai": "tu_dong",
+         "phep_do": "arms_in_front",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          0.0,
+          null
+         ],
+         "don_vi": "× chiều dài thân",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Cổ tay nằm phía trước mặt phẳng thân người (ước lượng 3D)",
+         "dung_sai": 0.05,
+         "vung_can_nguong": 0.1,
+         "ly_do_dung_sai": "Ước lượng chiều sâu (3D) của cổ tay so với thân có nhiễu",
+         "nguon_dung_sai": "he_thong"
+        },
+        {
+         "ma": "arms_stable",
+         "loai": "tu_dong",
+         "phep_do": "platform_std",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          null,
+          10
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Hình tay giữ ổn định: độ dao động (độ lệch chuẩn) của góc khuỷu tay trong 0,45 giây quanh thời điểm tiếp xúc",
+         "dung_sai": 4,
+         "vung_can_nguong": 6,
+         "ly_do_dung_sai": "Rung điểm khớp làm độ lệch chuẩn góc khuỷu tăng thêm vài độ ngay cả khi tay giữ yên",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "stt": 3,
+     "ten": "Điểm tiếp xúc bóng",
+     "ten_ngan": "Điểm tiếp xúc",
+     "yeu_cau": [
+      {
+       "ma": "3.1",
+       "noi_dung": "Bóng tiếp xúc vào 1/3 cẳng tay tính từ cổ tay về phía khuỷu tay",
+       "thanh_phan": [
+        {
+         "ma": "contact_zone",
+         "loai": "tu_dong",
+         "phep_do": "ball_forearm_position",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          0.0,
+          0.334
+         ],
+         "don_vi": "phần cẳng tay (0 = cổ tay, 1 = khuỷu)",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Vị trí hình chiếu tâm bóng lên cẳng tay tại khung hình bóng gần cẳng tay nhất",
+         "dung_sai": 0.06,
+         "vung_can_nguong": 0.1,
+         "ly_do_dung_sai": "Tâm bóng chiếu lên cẳng tay lệch do bóng có bán kính ≈ 0,4 lần chiều dài cẳng tay và do thời điểm lấy mẫu",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "3.2",
+       "noi_dung": "Điểm tiếp xúc nằm tương đối cân đối trên mặt phẳng hai cẳng tay",
+       "thanh_phan": [
+        {
+         "ma": "contact_center",
+         "loai": "tu_dong",
+         "phep_do": "ball_lateral_offset",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          null,
+          0.25
+         ],
+         "don_vi": "× chiều rộng vai",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Độ lệch ngang của tâm bóng so với đường giữa hai cẳng tay (cần góc quay chính diện/sau lưng)",
+         "dung_sai": 0.1,
+         "vung_can_nguong": 0.1,
+         "ly_do_dung_sai": "Độ lệch ngang chỉ đo được ở góc chính diện, sai số vị trí bóng ±0,1 vai",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "3.3",
+       "noi_dung": "Hai cẳng tay hướng về mục tiêu chuyền bóng",
+       "thanh_phan": [
+        {
+         "ma": "forearms_target",
+         "loai": "tu_dong",
+         "phep_do": "platform_ball_angle_deg",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          null,
+          30
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Hai cẳng tay hướng về mục tiêu: góc giữa hướng mặt phẳng hai cẳng tay và hướng bóng bay ra",
+         "dung_sai": 8,
+         "vung_can_nguong": 10,
+         "ly_do_dung_sai": "Sai số ước lượng từ video một camera",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "Hệ thống không biết vị trí mục tiêu; dùng hướng bóng bay ra làm hướng chuyền. Cần góc nghiêng/chéo."
+        }
+       ]
+      },
+      {
+       "ma": "3.4",
+       "noi_dung": "Không để bóng chạm bàn tay, cổ tay hoặc khuỷu tay",
+       "thanh_phan": [
+        {
+         "ma": "contact_not_joint",
+         "loai": "tu_dong",
+         "phep_do": "ball_forearm_position",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          0.05,
+          0.9
+         ],
+         "don_vi": "phần cẳng tay",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Điểm tiếp xúc không rơi vào vùng bàn tay/cổ tay (< 0,05) hoặc khuỷu tay (> 0,9)",
+         "dung_sai": 0.05,
+         "vung_can_nguong": 0.1,
+         "ly_do_dung_sai": "Như 3.1",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "stt": 4,
+     "ten": "Phối hợp lực toàn thân",
+     "ten_ngan": "Phối hợp lực",
+     "yeu_cau": [
+      {
+       "ma": "4.1",
+       "noi_dung": "Phối hợp lực đạp của chân, duỗi gối, nâng hông và vươn thân người từ dưới lên trên, ra trước",
+       "thanh_phan": [
+        {
+         "ma": "kinetic_chain",
+         "loai": "tu_dong",
+         "phep_do": "kinetic_chain",
+         "giai_doan": "thuc_hien_luc",
+         "khoang": [
+          1,
+          null
+         ],
+         "don_vi": "mức (0–1)",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Trong giai đoạn thực hiện lực: gối duỗi ra, hông nâng lên và hai chuyển động diễn ra đồng thời (lệch thời điểm bắt đầu ≤ 0,3 giây; khuỷu–gối ≤ 0,4 giây). Giá trị = tỉ lệ yếu tố phối hợp đạt",
+         "dung_sai": 0,
+         "vung_can_nguong": 0.34,
+         "ly_do_dung_sai": "Mức phối hợp = tỉ lệ yếu tố phối hợp đạt (duỗi gối, nâng hông, đồng thời…); thiếu một yếu tố → cận ngưỡng (Cần cải thiện), thiếu từ hai yếu tố → sai rõ",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "4.2",
+       "noi_dung": "Góc gối thay đổi khoảng 20°–40° trong quá trình duỗi chân chuyền bóng",
+       "thanh_phan": [
+        {
+         "ma": "knee_change",
+         "loai": "tu_dong",
+         "phep_do": "knee_extension_range",
+         "giai_doan": "thuc_hien_luc",
+         "khoang": [
+          20,
+          40
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Biên độ duỗi gối = góc gối lớn nhất sau khi duỗi − góc gối nhỏ nhất trước khi duỗi",
+         "dung_sai": 5,
+         "vung_can_nguong": 6,
+         "ly_do_dung_sai": "Biên độ là hiệu hai góc nên cộng dồn sai số đo của cả hai thời điểm",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "4.3",
+       "noi_dung": "Hai tay vung hoặc nâng theo hướng chuyền, biên độ nâng tay không vượt quá đường ngang vai",
+       "thanh_phan": [
+        {
+         "ma": "arms_below_shoulder",
+         "loai": "tu_dong",
+         "phep_do": "wrist_above_shoulder_max",
+         "giai_doan": "thuc_hien_luc",
+         "khoang": [
+          null,
+          0.0
+         ],
+         "don_vi": "× chiều dài thân",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Độ cao cổ tay so với đường ngang vai trong giai đoạn thực hiện lực đến 0,3 giây sau đó (bách phân vị 90, không lấy một khung hình đơn lẻ; dương = cao hơn vai)",
+         "dung_sai": 0.08,
+         "vung_can_nguong": 0.12,
+         "ly_do_dung_sai": "Điểm vai của mô hình là tâm khớp vai (thấp hơn mỏm vai vài cm); 0,08 × chiều dài thân ≈ 4 cm",
+         "nguon_dung_sai": "he_thong"
+        },
+        {
+         "ma": "arms_direction",
+         "loai": "tu_dong",
+         "phep_do": "arm_swing_ball_angle_deg",
+         "giai_doan": "thuc_hien_luc",
+         "khoang": [
+          null,
+          40
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Hai tay vung/nâng theo hướng chuyền: góc giữa hướng di chuyển của hai cổ tay và hướng bóng bay ra",
+         "dung_sai": 8,
+         "vung_can_nguong": 12,
+         "ly_do_dung_sai": "Sai số ước lượng từ video một camera",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "Dùng hướng bóng bay ra làm hướng chuyền. Cần góc nghiêng/chéo."
+        }
+       ]
+      },
+      {
+       "ma": "4.4",
+       "noi_dung": "Khuỷu tay duy trì gần duỗi thẳng, không gập tay khi tiếp xúc bóng",
+       "thanh_phan": [
+        {
+         "ma": "elbow_contact",
+         "loai": "tu_dong",
+         "phep_do": "elbow_angle_at_contact",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          165,
+          180
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Góc khuỷu tay tại thời điểm tiếp xúc (dùng ngưỡng 'duỗi gần thẳng' 165°–180° của yêu cầu 2.2)",
+         "dung_sai": 8,
+         "vung_can_nguong": 8,
+         "ly_do_dung_sai": "Sai số góc khớp của mô hình khung xương MediaPipe từ video một camera thường khoảng 5–10° (hình chiếu, che khuất, rung điểm khớp); thời điểm tiếp xúc xác định theo khung hình lấy mẫu (10–15 khung/giây)",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "stt": 5,
+     "ten": "Hiệu quả đường bóng và tính ổn định",
+     "ten_ngan": "Đường bóng",
+     "yeu_cau": [
+      {
+       "ma": "5.1",
+       "noi_dung": "Bóng bay đúng hướng mục tiêu, có đường vòng cung tương đối ổn định",
+       "thanh_phan": [
+        {
+         "ma": "ball_target_dir",
+         "loai": "tu_dong",
+         "phep_do": "ball_launch_dir_deg",
+         "giai_doan": "sau_tiep_xuc",
+         "khoang": [
+          20,
+          88
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Bóng bay đúng hướng: bóng bay lên và về phía trước người tập (hướng bay ra, 0° = ngang về trước, 90° = thẳng đứng)",
+         "dung_sai": 5,
+         "vung_can_nguong": 8,
+         "ly_do_dung_sai": "Sai số ước lượng từ video một camera",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "Không biết vị trí mục tiêu: chỉ kiểm tra bóng bay về phía trước, không bay ngược ra sau hoặc đi quá thấp. Cần góc nghiêng."
+        },
+        {
+         "ma": "arc_stable",
+         "loai": "tu_dong",
+         "phep_do": "ball_arc_fit",
+         "giai_doan": "sau_tiep_xuc",
+         "khoang": [
+          0.95,
+          null
+         ],
+         "don_vi": "R²",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Độ khớp quỹ đạo bóng với đường parabol sau tiếp xúc (R²)",
+         "dung_sai": 0.04,
+         "vung_can_nguong": 0.06,
+         "ly_do_dung_sai": "Vị trí bóng rung vài pixel giữa các khung hình làm R² giảm dù quỹ đạo thật là parabol",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "5.2",
+       "noi_dung": "Độ cao đường bóng phù hợp, bảo đảm bóng vượt lưới khi thực hiện tình huống chuyền cho đồng đội tấn công",
+       "thanh_phan": [
+        {
+         "ma": "ball_height_net",
+         "loai": "tu_dong",
+         "phep_do": "ball_apex_height_m",
+         "giai_doan": "sau_tiep_xuc",
+         "khoang": [
+          2.24,
+          null
+         ],
+         "don_vi": "m",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Độ cao đường bóng: đỉnh đường bóng cao hơn mép trên lưới (mặc định 2,24 m – đổi trong Tham số phân tích → Chiều cao lưới)",
+         "dung_sai": 0.1,
+         "vung_can_nguong": 0.2,
+         "ly_do_dung_sai": "Quy đổi mét theo đường kính bóng 21 cm, sai số khoảng ±10 cm",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "Giả định bóng và người cách camera như nhau; hệ thống chưa nhận diện lưới nên dùng chiều cao lưới trong cấu hình.",
+         "khoang_theo_tham_so": "chieu_cao_luoi_m"
+        }
+       ]
+      },
+      {
+       "ma": "5.3",
+       "noi_dung": "Hướng bóng lệch không quá 15° so với hướng mục tiêu trong bài tập định hướng.",
+       "thanh_phan": [
+        {
+         "ma": "ball_deviation",
+         "loai": "tu_dong",
+         "phep_do": "ball_dir_deviation_deg",
+         "giai_doan": "sau_tiep_xuc",
+         "khoang": [
+          null,
+          15
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Hướng bóng lệch ≤ 15° so với hướng mục tiêu (hướng mục tiêu ước lượng = hướng chuyền chủ đạo của các lần trong video)",
+         "dung_sai": 3,
+         "vung_can_nguong": 7,
+         "ly_do_dung_sai": "Sai số ước lượng từ video một camera",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "Một camera chỉ đo được độ lệch trên mặt phẳng hình ảnh; chính xác nhất khi quay sau lưng hoặc chính diện. Cần ≥ 2 lần chuyền có đường bay."
+        }
+       ]
+      },
+      {
+       "ma": "5.4",
+       "noi_dung": "Thực hiện 5 lần chuyền có ít nhất 4 lần bóng đến đúng khu vực mục tiêu",
+       "thanh_phan": [
+        {
+         "ma": "hits_target",
+         "loai": "tu_dong",
+         "phep_do": "hits_target",
+         "giai_doan": "sau_tiep_xuc",
+         "khoang": [
+          1,
+          null
+         ],
+         "don_vi": "lần (1 = đến đúng)",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Số lần bóng đến đúng khu vực mục tiêu: ít nhất 4/5 lần (80%) – mỗi lần xét đúng hướng chủ đạo (lệch ≤ 15°), bay về phía trước và đủ độ cao (khi đo được)",
+         "dung_sai": 0,
+         "vung_can_nguong": 0,
+         "ly_do_dung_sai": "Sai số ước lượng từ video một camera",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "ty_le_dat_toi_thieu": 0.8,
+         "han_che": "AI không thấy ô mục tiêu trên sân; kết quả là ước lượng từ đường bay. Video có ít hơn 5 lần chuyền thì tính theo tỷ lệ."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "cao_tay": {
+   "ten": "Chuyền bóng cao tay",
+   "tieu_de_tai_lieu": "2. Đánh giá kỹ thuật chuyền bóng cao tay bằng hai tay trước mặt",
+   "tieu_chi": [
+    {
+     "stt": 1,
+     "ten": "Tư thế chuẩn bị và di chuyển đón bóng",
+     "ten_ngan": "Tư thế chuẩn bị",
+     "yeu_cau": [
+      {
+       "ma": "1.1",
+       "noi_dung": "Khoảng cách hai chân rộng bằng hoặc hơn vai, khoảng 1,0–1,3 lần chiều rộng vai",
+       "thanh_phan": [
+        {
+         "ma": "stance",
+         "loai": "tu_dong",
+         "phep_do": "stance_ratio",
+         "giai_doan": "chuan_bi",
+         "khoang": [
+          1.0,
+          1.3
+         ],
+         "don_vi": "lần",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Tỉ lệ khoảng cách hai cổ chân / chiều rộng hai vai",
+         "dung_sai": 0.1,
+         "vung_can_nguong": 0.15,
+         "ly_do_dung_sai": "Điểm cổ chân dao động và phối cảnh camera làm tỉ lệ chân/vai lệch khoảng ±0,1–0,15",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "1.2",
+       "noi_dung": "Góc khớp gối: 120°–150°",
+       "thanh_phan": [
+        {
+         "ma": "knee_ready",
+         "loai": "tu_dong",
+         "phep_do": "knee_angle",
+         "giai_doan": "chuan_bi",
+         "khoang": [
+          120,
+          150
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Góc khớp gối (hông–gối–cổ chân), trung vị trong giai đoạn chuẩn bị",
+         "dung_sai": 6,
+         "vung_can_nguong": 8,
+         "ly_do_dung_sai": "Sai số góc khớp của mô hình khung xương MediaPipe từ video một camera thường khoảng 5–10° (hình chiếu, che khuất, rung điểm khớp)",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "1.3",
+       "noi_dung": "Góc nghiêng thân người về trước 10°–25° so với phương thẳng đứng",
+       "thanh_phan": [
+        {
+         "ma": "lean_ready",
+         "loai": "tu_dong",
+         "phep_do": "torso_lean",
+         "giai_doan": "chuan_bi",
+         "khoang": [
+          10,
+          25
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Góc giữa đoạn hông–vai và phương thẳng đứng, dương = ngả về trước",
+         "dung_sai": 5,
+         "vung_can_nguong": 6,
+         "ly_do_dung_sai": "Sai số góc khớp của mô hình khung xương MediaPipe từ video một camera thường khoảng 5–10° (hình chiếu, che khuất, rung điểm khớp); góc ngả thân phụ thuộc vị trí điểm hông vốn kém ổn định",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "1.4",
+       "noi_dung": "Trọng tâm cơ thể hạ thấp, hai bàn chân linh hoạt, mắt quan sát bóng",
+       "thanh_phan": [
+        {
+         "ma": "com_low",
+         "loai": "tu_dong",
+         "phep_do": "hip_drop",
+         "giai_doan": "chuan_bi",
+         "khoang": [
+          0.05,
+          null
+         ],
+         "don_vi": "× chiều dài chân",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Trọng tâm hạ thấp: hông ở giai đoạn chuẩn bị thấp hơn vị trí cao nhất của hông trong lần chuyền ít nhất 5% chiều dài chân",
+         "dung_sai": 0.02,
+         "vung_can_nguong": 0.03,
+         "ly_do_dung_sai": "Độ cao hông chuẩn hóa theo chiều dài chân có nhiễu khoảng ±0,02",
+         "nguon_dung_sai": "he_thong"
+        },
+        {
+         "ma": "feet_agile",
+         "loai": "tu_dong",
+         "phep_do": "feet_activity",
+         "giai_doan": "chuan_bi",
+         "khoang": [
+          0.04,
+          null
+         ],
+         "don_vi": "× chiều dài chân",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Hai bàn chân linh hoạt: biên độ điều chỉnh vị trí bàn chân trước khi chạm bóng",
+         "dung_sai": 0.01,
+         "vung_can_nguong": 0.02,
+         "ly_do_dung_sai": "Đã lọc rung điểm khớp; sai số còn khoảng 0,01 chiều dài chân",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "Chỉ số gián tiếp: không đo được kiễng gót / dồn trọng tâm lên mũi chân."
+        },
+        {
+         "ma": "eyes_ball",
+         "loai": "tu_dong",
+         "phep_do": "head_ball_angle_deg",
+         "giai_doan": "chuan_bi",
+         "khoang": [
+          null,
+          45
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Mắt quan sát bóng – ước lượng gián tiếp: góc giữa hướng mặt (tai → mũi) và hướng tới bóng trong 0,6 s trước khi chạm bóng",
+         "dung_sai": 8,
+         "vung_can_nguong": 12,
+         "ly_do_dung_sai": "Hướng mặt ước lượng từ điểm tai – mũi, sai số khoảng 5–10°",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "AI không nhìn thấy con ngươi; chỉ đo được hướng đầu. Không đo được khi người tập quay thẳng mặt vào camera."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "stt": 2,
+     "ten": "Hình tay",
+     "ten_ngan": "Hình tay",
+     "yeu_cau": [
+      {
+       "ma": "2.1",
+       "noi_dung": "Góc khuỷu tay 90°–120°",
+       "thanh_phan": [
+        {
+         "ma": "elbow_shape",
+         "loai": "tu_dong",
+         "phep_do": "elbow_angle_both",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          90,
+          120
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Góc khuỷu tay của cả hai tay khi đón bóng (quanh thời điểm tiếp xúc)",
+         "dung_sai": 8,
+         "vung_can_nguong": 8,
+         "ly_do_dung_sai": "Sai số góc khớp của mô hình khung xương MediaPipe từ video một camera thường khoảng 5–10° (hình chiếu, che khuất, rung điểm khớp)",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "2.2",
+       "noi_dung": "Hai khuỷu tay mở tự nhiên sang hai bên, không ép sát thân người",
+       "thanh_phan": [
+        {
+         "ma": "elbows_open",
+         "loai": "tu_dong",
+         "phep_do": "elbow_spread",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          1.0,
+          null
+         ],
+         "don_vi": "× chiều rộng vai",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Khoảng cách hai khuỷu tay / chiều rộng vai (≥ 1,0 nghĩa là khuỷu tay không ép vào trong đường vai)",
+         "dung_sai": 0.12,
+         "vung_can_nguong": 0.15,
+         "ly_do_dung_sai": "Khoảng cách hai khuỷu trên hình phụ thuộc góc quay",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "2.3",
+       "noi_dung": "Hai ngón cái và hai ngón trỏ tạo thành hình tam giác cân, các ngón tay xòe tự nhiên, hai bàn tay tạo thành hình túi để đón bóng.",
+       "thanh_phan": [
+        {
+         "ma": "hand_triangle",
+         "loai": "tu_dong",
+         "phep_do": "hand_triangle_gap",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          null,
+          1.2
+         ],
+         "don_vi": "× cỡ bàn tay",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Hai ngón cái – hai ngón trỏ tạo hình tam giác: khoảng hở lớn nhất giữa hai đầu ngón cái / hai đầu ngón trỏ khi đón bóng (MediaPipe Hands)",
+         "dung_sai": 0.15,
+         "vung_can_nguong": 0.3,
+         "ly_do_dung_sai": "Điểm đầu ngón tay nhỏ trên hình, sai số khoảng 15% cỡ bàn tay",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "Bàn tay nhỏ trên hình nên độ tin cậy phụ thuộc độ phân giải video; khi không nhận diện được bàn tay, dùng điểm ngón của khung xương (tin cậy thấp)."
+        },
+        {
+         "ma": "fingers_spread",
+         "loai": "tu_dong",
+         "phep_do": "finger_spread_deg",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          15,
+          75
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Các ngón tay xòe tự nhiên, bàn tay hình túi: góc xòe giữa ngón trỏ và ngón út (MediaPipe Hands)",
+         "dung_sai": 5,
+         "vung_can_nguong": 8,
+         "ly_do_dung_sai": "Góc trên hình chiếu 2D, sai số khoảng 5°",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "Hình chiếu 2D của bàn tay; không đo được độ khum lòng bàn tay."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "stt": 3,
+     "ten": "Điểm tiếp xúc bóng",
+     "ten_ngan": "Điểm tiếp xúc",
+     "yeu_cau": [
+      {
+       "ma": "3.1",
+       "noi_dung": "Vị trí tiếp xúc bóng ở phía trước trán, cách trán khoảng 15–20 cm",
+       "thanh_phan": [
+        {
+         "ma": "contact_distance",
+         "loai": "tu_dong",
+         "phep_do": "ball_forehead_distance_cm",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          15,
+          20
+         ],
+         "don_vi": "cm",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Khoảng cách từ trán đến mép bóng gần nhất tại thời điểm tiếp xúc, quy đổi cm theo đường kính bóng",
+         "dung_sai": 5,
+         "vung_can_nguong": 5,
+         "ly_do_dung_sai": "Quy đổi cm theo đường kính bóng và điểm trán ước tính từ mắt–miệng, sai số khoảng ±5 cm",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "3.2",
+       "noi_dung": "Tâm bóng nằm phía trước vùng trán, không nằm trực tiếp trên đỉnh đầu.",
+       "thanh_phan": [
+        {
+         "ma": "ball_front",
+         "loai": "tu_dong",
+         "phep_do": "ball_forward_offset",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          1.0,
+          null
+         ],
+         "don_vi": "× bán kính bóng",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Tâm bóng nằm trước trán theo hướng mặt ít nhất một bán kính bóng",
+         "dung_sai": 0.3,
+         "vung_can_nguong": 0.4,
+         "ly_do_dung_sai": "Điểm trán ước tính từ mắt–miệng, sai số khoảng ±0,3 bán kính bóng",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "3.3",
+       "noi_dung": "Góc khuỷu tay tại thời điểm tiếp xúc khoảng 90°–120°",
+       "thanh_phan": [
+        {
+         "ma": "elbow_contact",
+         "loai": "tu_dong",
+         "phep_do": "elbow_angle_at_contact",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          90,
+          120
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Góc khuỷu tay tại thời điểm tiếp xúc",
+         "dung_sai": 8,
+         "vung_can_nguong": 8,
+         "ly_do_dung_sai": "Sai số góc khớp của mô hình khung xương MediaPipe từ video một camera thường khoảng 5–10° (hình chiếu, che khuất, rung điểm khớp); thời điểm tiếp xúc xác định theo khung hình lấy mẫu (10–15 khung/giây)",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "3.4",
+       "noi_dung": "Bóng tiếp xúc bằng phần chai tay của các ngón cái, ngón trỏ, ngón giữa và một phần ngón áp út, không chạm lòng bàn tay",
+       "thanh_phan": [
+        {
+         "ma": "finger_contact",
+         "loai": "tu_dong",
+         "phep_do": "palm_ball_gap",
+         "giai_doan": "tiep_xuc",
+         "khoang": [
+          0.25,
+          null
+         ],
+         "don_vi": "× cỡ bàn tay",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Bóng tiếp xúc bằng phần chai các ngón tay, không chạm lòng bàn tay: khoảng cách từ lòng bàn tay đến mặt bóng lúc chạm",
+         "dung_sai": 0.08,
+         "vung_can_nguong": 0.12,
+         "ly_do_dung_sai": "Ước lượng 2D, sai số khoảng 0,08 cỡ bàn tay",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "Hình chiếu 2D có thể làm khoảng cách nhỏ đi; cần thấy cả bóng và bàn tay lúc chạm."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "stt": 4,
+     "ten": "Phối hợp lực toàn thân",
+     "ten_ngan": "Phối hợp lực",
+     "yeu_cau": [
+      {
+       "ma": "4.1",
+       "noi_dung": "Góc gối chuyển từ khoảng 120°–150° sang 160°–175° khi duỗi chân",
+       "thanh_phan": [
+        {
+         "ma": "knee_from",
+         "loai": "tu_dong",
+         "phep_do": "knee_min_before",
+         "giai_doan": "thuc_hien_luc",
+         "khoang": [
+          120,
+          150
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Góc gối nhỏ nhất trước khi duỗi",
+         "dung_sai": 6,
+         "vung_can_nguong": 8,
+         "ly_do_dung_sai": "Sai số góc khớp của mô hình khung xương MediaPipe từ video một camera thường khoảng 5–10° (hình chiếu, che khuất, rung điểm khớp)",
+         "nguon_dung_sai": "he_thong"
+        },
+        {
+         "ma": "knee_to",
+         "loai": "tu_dong",
+         "phep_do": "knee_max_after",
+         "giai_doan": "thuc_hien_luc",
+         "khoang": [
+          160,
+          175
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Góc gối lớn nhất sau khi duỗi",
+         "dung_sai": 5,
+         "vung_can_nguong": 6,
+         "ly_do_dung_sai": "Sai số góc khớp của mô hình khung xương MediaPipe từ video một camera thường khoảng 5–10° (hình chiếu, che khuất, rung điểm khớp); gối duỗi hết (≈180°) ở 2D thường đọc thành 170–178°",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "4.2",
+       "noi_dung": "Biên độ duỗi gối khoảng 20°–40°",
+       "thanh_phan": [
+        {
+         "ma": "knee_change",
+         "loai": "tu_dong",
+         "phep_do": "knee_extension_range",
+         "giai_doan": "thuc_hien_luc",
+         "khoang": [
+          20,
+          40
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Biên độ duỗi gối",
+         "dung_sai": 5,
+         "vung_can_nguong": 6,
+         "ly_do_dung_sai": "Biên độ là hiệu hai góc nên cộng dồn sai số đo của cả hai thời điểm",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "4.3",
+       "noi_dung": "Góc khuỷu tay mở rộng dần từ 90°–120° lên khoảng 150°–175° trong quá trình đẩy bóng.",
+       "thanh_phan": [
+        {
+         "ma": "elbow_from",
+         "loai": "tu_dong",
+         "phep_do": "elbow_min_before",
+         "giai_doan": "thuc_hien_luc",
+         "khoang": [
+          90,
+          120
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Góc khuỷu tay nhỏ nhất trước khi đẩy bóng",
+         "dung_sai": 8,
+         "vung_can_nguong": 8,
+         "ly_do_dung_sai": "Sai số góc khớp của mô hình khung xương MediaPipe từ video một camera thường khoảng 5–10° (hình chiếu, che khuất, rung điểm khớp)",
+         "nguon_dung_sai": "he_thong"
+        },
+        {
+         "ma": "elbow_to",
+         "loai": "tu_dong",
+         "phep_do": "elbow_max_after",
+         "giai_doan": "thuc_hien_luc",
+         "khoang": [
+          150,
+          175
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Góc khuỷu tay lớn nhất sau khi đẩy bóng",
+         "dung_sai": 6,
+         "vung_can_nguong": 8,
+         "ly_do_dung_sai": "Sai số góc khớp của mô hình khung xương MediaPipe từ video một camera thường khoảng 5–10° (hình chiếu, che khuất, rung điểm khớp)",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "4.4",
+       "noi_dung": "Cổ tay duỗi linh hoạt khoảng 10°–30°, phối hợp với lực đạp chân và vươn thân người.",
+       "thanh_phan": [
+        {
+         "ma": "wrist_ext",
+         "loai": "tu_dong",
+         "phep_do": "wrist_extension_range",
+         "giai_doan": "thuc_hien_luc",
+         "khoang": [
+          10,
+          30
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Biên độ duỗi cổ tay (khuỷu–cổ tay–ngón trỏ). Điểm ngón tay của mô hình khung xương kém chính xác nên độ tin cậy thường thấp",
+         "dung_sai": 6,
+         "vung_can_nguong": 8,
+         "ly_do_dung_sai": "Điểm ngón tay của mô hình khung xương kém chính xác",
+         "nguon_dung_sai": "he_thong"
+        },
+        {
+         "ma": "kinetic_chain",
+         "loai": "tu_dong",
+         "phep_do": "kinetic_chain",
+         "giai_doan": "thuc_hien_luc",
+         "khoang": [
+          1,
+          null
+         ],
+         "don_vi": "mức (0–1)",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Duỗi gối, nâng hông và duỗi khuỷu tay diễn ra phối hợp (lệch thời điểm bắt đầu ≤ 0,3 giây; khuỷu–gối ≤ 0,4 giây). Giá trị = tỉ lệ yếu tố phối hợp đạt",
+         "dung_sai": 0,
+         "vung_can_nguong": 0.34,
+         "ly_do_dung_sai": "Mức phối hợp = tỉ lệ yếu tố phối hợp đạt (duỗi gối, nâng hông, đồng thời…); thiếu một yếu tố → cận ngưỡng (Cần cải thiện), thiếu từ hai yếu tố → sai rõ",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "stt": 5,
+     "ten": "Hiệu quả đường bóng và tính ổn định",
+     "ten_ngan": "Đường bóng",
+     "yeu_cau": [
+      {
+       "ma": "5.1",
+       "noi_dung": "Góc phóng bóng tham chiếu: 45°–60° so với phương ngang trong bài tập chuyền bóng cao cho đồng đội tấn công.",
+       "thanh_phan": [
+        {
+         "ma": "launch_angle",
+         "loai": "tu_dong",
+         "phep_do": "ball_launch_angle",
+         "giai_doan": "sau_tiep_xuc",
+         "khoang": [
+          45,
+          60
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Góc bay ra của bóng so với phương ngang (cần camera quay vuông góc với hướng chuyền)",
+         "dung_sai": 6,
+         "vung_can_nguong": 8,
+         "ly_do_dung_sai": "Góc bay ra đo trên hình chiếu; camera không vuông góc hướng chuyền làm lệch 5–10°",
+         "nguon_dung_sai": "he_thong"
+        }
+       ]
+      },
+      {
+       "ma": "5.2",
+       "noi_dung": "Bóng bay theo đường vòng cung ổn định, ít xoáy.",
+       "thanh_phan": [
+        {
+         "ma": "arc_stable",
+         "loai": "tu_dong",
+         "phep_do": "ball_arc_fit",
+         "giai_doan": "sau_tiep_xuc",
+         "khoang": [
+          0.95,
+          null
+         ],
+         "don_vi": "R²",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Độ khớp quỹ đạo bóng với đường parabol (R²)",
+         "dung_sai": 0.04,
+         "vung_can_nguong": 0.06,
+         "ly_do_dung_sai": "Vị trí bóng rung vài pixel giữa các khung hình làm R² giảm dù quỹ đạo thật là parabol",
+         "nguon_dung_sai": "he_thong"
+        },
+        {
+         "ma": "low_spin",
+         "loai": "tu_dong",
+         "phep_do": "ball_spin_proxy",
+         "giai_doan": "sau_tiep_xuc",
+         "khoang": [
+          null,
+          0.15
+         ],
+         "don_vi": "× g",
+         "nguon_nguong": "he_thong",
+         "mo_ta": "Bóng ít xoáy – chỉ số gián tiếp: độ cong ngang của đường bóng (bóng xoáy mạnh bị lực Magnus làm cong đường bay)",
+         "dung_sai": 0.05,
+         "vung_can_nguong": 0.1,
+         "ly_do_dung_sai": "Độ cong ước lượng từ quỹ đạo 2D, sai số khoảng 0,05 g",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "Video thường không đo được trực tiếp số vòng xoáy; độ tin cậy của phép đo này luôn ở mức thấp–trung bình."
+        }
+       ]
+      },
+      {
+       "ma": "5.3",
+       "noi_dung": "Hướng bóng lệch không quá 10°–15° so với hướng mục tiêu.",
+       "thanh_phan": [
+        {
+         "ma": "ball_deviation",
+         "loai": "tu_dong",
+         "phep_do": "ball_dir_deviation_deg",
+         "giai_doan": "sau_tiep_xuc",
+         "khoang": [
+          null,
+          15
+         ],
+         "don_vi": "°",
+         "nguon_nguong": "tai_lieu",
+         "mo_ta": "Hướng bóng lệch không quá 10°–15° so với hướng mục tiêu (dùng mức 15°; hướng mục tiêu ước lượng = hướng chuyền chủ đạo của video)",
+         "dung_sai": 3,
+         "vung_can_nguong": 7,
+         "ly_do_dung_sai": "Sai số ước lượng từ video một camera",
+         "nguon_dung_sai": "he_thong",
+         "gian_tiep": true,
+         "han_che": "Một camera chỉ đo được độ lệch trên mặt phẳng hình ảnh; chính xác nhất khi quay sau lưng hoặc chính diện. Cần ≥ 2 lần chuyền có đường bay."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

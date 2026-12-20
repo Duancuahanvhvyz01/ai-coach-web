@@ -1,0 +1,60 @@
+{
+  "nguon": "Quy tắc vận hành của hệ thống theo yêu cầu nâng cấp 'tự động đánh giá' (12/2026). Nội dung tài liệu gốc giữ nguyên ở 'nguyen_van_tai_lieu' và trong file xep_loai.goc.json – không bị sửa.",
+  "nguyen_van_tai_lieu": [
+    "* Loại Đạt:",
+    "- Mức 1: Đạt 3/5 tiêu chí → Đạt trung bình",
+    "- Mức 2: Đạt 4/5 tiêu chí → Đạt khá",
+    "- Đạt 4/5 tiêu chí → Đạt giỏi",
+    "* Loại Chưa đạt:",
+    "Đạt dưới 3/5 tiêu chí → Chưa đạt"
+  ],
+  "ghi_chu_xu_ly_tai_lieu": "Tài liệu ghi 'Đạt 4/5 tiêu chí → Đạt khá' và 'Đạt 4/5 tiêu chí → Đạt giỏi' (trùng mức 4/5) và chưa có mức 5/5. Quy tắc vận hành dưới đây do người dùng quy định: 5/5 → Đạt giỏi, 4/5 → Đạt khá, 3/5 → Đạt trung bình, dưới 3/5 → Chưa đạt. Giáo viên vẫn chỉnh được trong trang Cấu hình → Quy tắc xếp loại.",
+  "da_xac_nhan": true,
+  "nguoi_xac_nhan": "Người dùng (yêu cầu nâng cấp tự động đánh giá)",
+  "canh_bao": null,
+  "nguong_loai_dat": 3,
+  "nguong_loai_dat_nguon": "Suy ra từ dòng 'Đạt dưới 3/5 tiêu chí → Chưa đạt' của tài liệu: từ 3/5 tiêu chí trở lên thuộc Loại Đạt. Chỉ dùng để ghi 'Loại Đạt' cho trường hợp tài liệu chưa quy định mức (5/5); KHÔNG tự đặt mức Khá/Giỏi.",
+  "thieu_du_lieu": {
+    "cach_tinh": "ty_le",
+    "mo_ta": "Khi có tiêu chí chưa đủ dữ liệu quan sát: tính tỷ lệ đạt trên các tiêu chí ĐÃ có bằng chứng (không tính tiêu chí thiếu dữ liệu là 0 điểm), quy về thang 5 (tỷ lệ × 5, làm tròn xuống) rồi tra bảng quy tắc. Ví dụ 4/4 tiêu chí đo được đều đạt → tương đương 5/5; 3/4 → 3,75 → mức 3/5. Kết quả ghi rõ là tạm tính và kèm mức độ tin cậy.",
+    "so_tieu_chi_toi_thieu_tam_tinh": 3,
+    "so_tieu_chi_toi_thieu_mo_ta": "Có từ 3 tiêu chí đủ bằng chứng: xếp loại tạm tính. Có 1–2 tiêu chí: xếp loại sơ bộ, độ tin cậy thấp. Không có tiêu chí nào: chưa đủ dữ liệu để xếp loại."
+  },
+  "quy_tac": [
+    {
+      "so_tieu_chi_dat": [
+        0,
+        1,
+        2
+      ],
+      "xep_loai": "Chưa đạt",
+      "loai": "Chưa đạt",
+      "dong_tai_lieu": "Đạt dưới 3/5 tiêu chí → Chưa đạt"
+    },
+    {
+      "so_tieu_chi_dat": [
+        3
+      ],
+      "xep_loai": "Đạt trung bình",
+      "loai": "Đạt",
+      "dong_tai_lieu": "Mức 1: Đạt 3/5 tiêu chí → Đạt trung bình"
+    },
+    {
+      "so_tieu_chi_dat": [
+        4
+      ],
+      "xep_loai": "Đạt khá",
+      "loai": "Đạt",
+      "dong_tai_lieu": "Mức 2: Đạt 4/5 tiêu chí → Đạt khá"
+    },
+    {
+      "so_tieu_chi_dat": [
+        5
+      ],
+      "xep_loai": "Đạt giỏi",
+      "loai": "Đạt",
+      "dong_tai_lieu": "Quy tắc vận hành: 5/5 → Đạt giỏi (tài liệu ghi 'Đạt 4/5 tiêu chí → Đạt giỏi')"
+    }
+  ],
+  "phien_ban_quy_tac": 3
+}

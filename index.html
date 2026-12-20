@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Coach – Phân tích kỹ thuật chuyền bóng</title>
+  <meta name="description" content="Phân tích kỹ thuật chuyền bóng chuyền thấp tay và cao tay từ video, chạy hoàn toàn trong trình duyệt.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='28' fill='%231d6fd8'/><path d='M8 30c14-6 34-6 48 4M20 8c2 16 14 30 34 34M12 48c10-14 22-26 40-30' stroke='white' stroke-width='4' fill='none'/></svg>">
+  <!-- Bật chế độ cô lập (cross-origin isolation) để mô hình chạy đa luồng, nhanh hơn 2–3 lần -->
+  <script src="coi-serviceworker.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="vendor/plotly.min.js" defer></script>
+  <script src="vendor/jspdf.umd.min.js" defer></script>
+  <script src="vendor/jspdf.plugin.autotable.min.js" defer></script>
+  <script src="vendor/docx.umd.js" defer></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="side" id="side">
+      <button class="menu-btn" id="menuBtn" aria-label="Mở menu">Menu</button>
+      <div class="brand-row">
+        <div class="brand-mark" aria-hidden="true">AC</div>
+        <div>
+          <div class="brand">AI COACH</div>
+          <div class="brand-sub">Phân tích kỹ thuật chuyền bóng chuyền · Lớp 10</div>
+        </div>
+      </div>
+      <div class="side-label">Không gian làm việc</div>
+      <nav id="nav" aria-label="Điều hướng chính"></nav>
+      <div class="side-info" id="sideInfo"></div>
+    </aside>
+    <main id="app"><div class="loading"><span class="spin"></span>Đang tải AI Coach…</div></main>
+  </div>
+  <noscript><p style="padding:20px">Website cần bật JavaScript.</p></noscript>
+</body>
+</html>

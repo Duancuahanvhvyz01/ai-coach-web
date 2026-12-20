@@ -1,0 +1,92 @@
+{
+  "nguon": "Tiêu chí đánh giá.docx – cột 'Đánh giá kết quả' / 'Đánh giá xếp loại' (giống nhau ở cả hai kỹ thuật)",
+  "nguyen_van_tai_lieu": [
+    "* Loại Đạt:",
+    "- Mức 1: Đạt 3/5 tiêu chí → Đạt trung bình",
+    "- Mức 2: Đạt 4/5 tiêu chí → Đạt khá",
+    "- Đạt 4/5 tiêu chí → Đạt giỏi",
+    "* Loại Chưa đạt:",
+    "Đạt dưới 3/5 tiêu chí → Chưa đạt"
+  ],
+  "can_giao_vien_xac_nhan": true,
+  "da_xac_nhan": false,
+  "nguoi_xac_nhan": "",
+  "canh_bao": "Tài liệu ghi cùng một mức 4/5 tiêu chí cho hai xếp loại khác nhau (Đạt khá và Đạt giỏi), và chưa ghi xếp loại cho trường hợp đạt 5/5 tiêu chí. Hệ thống giữ nguyên nội dung tài liệu; giáo viên cần xác nhận quy tắc trong trang 'Cấu hình xếp loại'.",
+  "nguong_loai_dat": 3,
+  "nguong_loai_dat_nguon": "Suy ra từ dòng 'Đạt dưới 3/5 tiêu chí → Chưa đạt' của tài liệu: từ 3/5 tiêu chí trở lên thuộc Loại Đạt. Chỉ dùng để ghi 'Loại Đạt' cho trường hợp tài liệu chưa quy định mức (5/5); KHÔNG tự đặt mức Khá/Giỏi.",
+  "quy_tac": [
+    {
+      "so_tieu_chi_dat": [
+        0,
+        1,
+        2
+      ],
+      "xep_loai": "Chưa đạt",
+      "loai": "Chưa đạt",
+      "dong_tai_lieu": "Đạt dưới 3/5 tiêu chí → Chưa đạt"
+    },
+    {
+      "so_tieu_chi_dat": [
+        3
+      ],
+      "xep_loai": "Đạt trung bình",
+      "loai": "Đạt",
+      "dong_tai_lieu": "Mức 1: Đạt 3/5 tiêu chí → Đạt trung bình"
+    },
+    {
+      "so_tieu_chi_dat": [
+        4
+      ],
+      "xep_loai": "Đạt khá",
+      "loai": "Đạt",
+      "dong_tai_lieu": "Mức 2: Đạt 4/5 tiêu chí → Đạt khá"
+    },
+    {
+      "so_tieu_chi_dat": [
+        4
+      ],
+      "xep_loai": "Đạt giỏi",
+      "loai": "Đạt",
+      "dong_tai_lieu": "Đạt 4/5 tiêu chí → Đạt giỏi"
+    }
+  ],
+  "phuong_an_de_xuat": {
+    "mo_ta": "Phương án gợi ý để giáo viên cân nhắc (KHÔNG tự áp dụng): 3/5 → Đạt trung bình, 4/5 → Đạt khá, 5/5 → Đạt giỏi. Giáo viên bấm 'Dùng phương án đề xuất' trong trang Cấu hình → Quy tắc xếp loại, kiểm tra rồi tích 'Đã xác nhận'.",
+    "quy_tac": [
+      {
+        "so_tieu_chi_dat": [
+          0,
+          1,
+          2
+        ],
+        "xep_loai": "Chưa đạt",
+        "loai": "Chưa đạt",
+        "dong_tai_lieu": "Đạt dưới 3/5 tiêu chí → Chưa đạt"
+      },
+      {
+        "so_tieu_chi_dat": [
+          3
+        ],
+        "xep_loai": "Đạt trung bình",
+        "loai": "Đạt",
+        "dong_tai_lieu": "Mức 1: Đạt 3/5 tiêu chí → Đạt trung bình"
+      },
+      {
+        "so_tieu_chi_dat": [
+          4
+        ],
+        "xep_loai": "Đạt khá",
+        "loai": "Đạt",
+        "dong_tai_lieu": "Mức 2: Đạt 4/5 tiêu chí → Đạt khá"
+      },
+      {
+        "so_tieu_chi_dat": [
+          5
+        ],
+        "xep_loai": "Đạt giỏi",
+        "loai": "Đạt",
+        "dong_tai_lieu": "Tài liệu ghi 'Đạt 4/5 tiêu chí → Đạt giỏi' – phương án đề xuất hiểu là 5/5 (cần giáo viên xác nhận)"
+      }
+    ]
+  }
+}
