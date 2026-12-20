@@ -483,7 +483,6 @@ video, img.full, canvas.full { border: 1px solid #dce5f0; border-radius: 14px; b
   .layout { display: block; }
   aside.side {
     position: sticky;
-    top: 0;
     width: 100%;
     height: auto;
     min-height: 0;
