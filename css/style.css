@@ -546,3 +546,18 @@ ul.fb { margin: 0; padding-left: 18px; } ul.fb li { margin-bottom: 6px; line-hei
 .conclusion { line-height: 1.6; background: #f7fafd; }
 .tag-ind { display: inline-block; font-size: 0.72rem; padding: 1px 6px; border-radius: 8px; background: #fff3d6; color: #8a5300; }
 @media (max-width: 900px) { .g3, .g4 { grid-template-columns: minmax(0, 1fr); } }
+/* FIX MENU MOBILE KHONG CHE NOI DUNG */
+@media (max-width: 760px) {
+    aside.side {
+        position: static !important;
+        top: auto !important;
+        z-index: auto !important;
+        width: 100%;
+        height: auto;
+    }
+
+    main {
+        position: relative;
+        width: 100%;
+    }
+}
